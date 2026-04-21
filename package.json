@@ -1,0 +1,13 @@
+{
+  "name": "banking-cli",
+  "version": "1.0.0",
+  "description": "Banking CLI application with ACID-compliant file-based storage",
+  "main": "banking.js",
+  "scripts": {
+    "start": "node banking.js",
+    "test": "node test.js"
+  },
+  "keywords": ["banking", "cli", "acid", "storage"],
+  "author": "",
+  "license": "MIT"
+}
